@@ -1,55 +1,72 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A -> 1.0.0
+Modified principles: N/A (initial constitution)
+Added sections: All sections (new constitution)
+Removed sections: N/A
+Templates requiring updates:
+  - .specify/templates/plan-template.md ✅ updated
+  - .specify/templates/spec-template.md ✅ updated
+  - .specify/templates/tasks-template.md ✅ updated
+  - .specify/templates/adr-template.md ✅ updated
+  - .specify/templates/checklist-template.md ✅ updated
+Follow-up TODOs: None
+-->
+# Hackathon II – The Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI-Native Development
+Every implementation must be generated through AI assistance using Claude Code; Manual coding by human developers is prohibited; All code must originate from specifications using AI as the implementation engine.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development
+Specifications must precede all code implementation; If behavior is incorrect, refine the specifications rather than patching in code; Every feature must have explicit, deterministic behavior defined in advance.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Deterministic Behavior (NON-NEGOTIABLE)
+Each phase must remain independently runnable and verifiable; All input/output behavior must be explicitly specified; State transitions must be deterministic and predictable; Clear error handling rules must be defined.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Evolutionary Architecture
+Each phase must build upon the guarantees of prior phases; Five deterministic phases from in-memory Python to cloud-native system; All phases must remain independently runnable and verifiable; Architecture decisions must support evolution to subsequent phases.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Specification Completeness
+One Markdown Constitution governing each phase; One or more Feature Specs per capability; Acceptance criteria must be expressed as verifiable outcomes; All edge cases must be specified explicitly; All commands and behaviors must be exhaustively enumerated.
 
-### [PRINCIPLE_6_NAME]
+### VI. Technology Boundary Compliance
+Phase I restricted to Python, console interface, in-memory storage only; No networking or persistence allowed in Phase I; No external services or background processes; Use only Python standard library for Phase I.
 
+## Implementation Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Prohibited Activities
+- Manual coding by human developers
+- Direct code patches when behavior is incorrect (refine specs instead)
+- Violation of technology boundaries per phase
+- Use of external services, databases, or file persistence in Phase I
+- Framework abstractions beyond Python standard library (Phase I only)
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Mandatory Requirements
+- All implementation must be generated from specifications using Claude Code
+- Each phase must be independently runnable and verifiable
+- Specifications must be compatible with Spec-Kit Plus syntax
+- No ambiguous language allowed in specifications ("should", "may", "etc.")
+- All behavior must be exhaustively enumerated and explicitly specified
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Specification Process
+- Features begin with complete specifications before any implementation
+- Specifications must include explicit input/output behavior
+- State transitions must be deterministic with clear rules
+- Error handling must be comprehensively specified
+- Acceptance criteria must be verifiable outcomes
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Implementation Process
+- AI generates all code from specifications
+- If implementation doesn't match requirements, refine specification
+- Never patch code to fix specification deficiencies
+- Maintain deterministic behavior at every phase
+- Verify each phase independently before proceeding
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices and development approaches; All implementation must comply with AI-native and spec-driven principles; Amendments require formal documentation and approval; Each phase must maintain its own constitution aligned with its technology boundaries; Code reviews must verify compliance with constitutional principles.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-09 | **Last Amended**: 2026-01-09

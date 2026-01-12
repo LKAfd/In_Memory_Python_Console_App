@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""
+Executable script for the Todo CLI Application
+"""
+import sys
+import os
+# Add the project root to the Python path so modules can be imported
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from src.todo_app.cli.main import main
+
+if __name__ == "__main__":
+    sys.exit(main())
