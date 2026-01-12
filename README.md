@@ -54,13 +54,12 @@ through command-line commands.
 
 Run the Todo CLI using the following command:
 
-````bash
+```bash
 C:\my_projects\hackathon_02\todo
 
-```bash
 todo add "Buy groceries"
 todo list
 todo update 1 "Buy groceries and cook dinner"
 todo complete 1
 todo delete 1
-````
+```
